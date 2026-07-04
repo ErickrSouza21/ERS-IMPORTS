@@ -1,0 +1,280 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#04071d;
+    color:#d9c28b;
+    font-family:Georgia, serif;
+}
+
+/* ================= HEADER ================= */
+
+header{
+    display:grid;
+    grid-template-columns:220px 1fr;
+    align-items:center;
+    padding:15px 30px;
+    border-bottom:1px solid #1c5a8d;
+}
+
+.logo img{
+    width:170px;
+}
+
+nav{
+    display:grid;
+    grid-auto-flow:column;
+    justify-content:end;
+    gap:20px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#d9c28b;
+    font-size:18px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:white;
+}
+
+.btn{
+    background:#c6a55c;
+    color:#04071d;
+    padding:6px 14px;
+}
+
+/* ================= CONTAINER ================= */
+
+.container{
+    display:grid;
+    gap:35px;
+    padding:30px;
+}
+
+/* ================= PESQUISA ================= */
+
+.barra-pesquisa{
+    display:grid;
+    grid-template-columns:1fr 50px;
+    justify-self:center;
+    width:55%;
+}
+
+.barra-pesquisa input{
+    padding:12px;
+    background:#2f3f47;
+    color:#d9c28b;
+    border:none;
+    outline:none;
+    font-size:16px;
+}
+
+.barra-pesquisa input::placeholder{
+    color:#c7b27c;
+}
+
+.barra-pesquisa button{
+    background:transparent;
+    border:none;
+    color:#d9c28b;
+    font-size:20px;
+    cursor:pointer;
+}
+
+/* ================= CONTEÚDO ================= */
+
+.conteudo{
+    display:grid;
+    grid-template-columns:220px 1fr;
+    gap:40px;
+}
+
+/* ================= FILTROS ================= */
+
+.filtros{
+    display:grid;
+    gap:18px;
+    align-content:start;
+}
+
+.filtros select{
+    padding:10px;
+    background:#2f3f47;
+    color:#d9c28b;
+    border:none;
+    font-size:16px;
+    cursor:pointer;
+}
+
+/* ================= RESULTADOS ================= */
+
+.resultado {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-left: 260px; /* espaço dos filtros */
+    padding: 20px;
+}
+
+.card {
+    width: 250px;
+    background-color: #00061C;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    padding-bottom: 15px;
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 10px 0 5px;
+    font-size: 18px;
+}
+
+.card .ano {
+    color: #d9c28b;
+    font-size: 14px;
+}
+
+.card .preco {
+    color: #d9c28b;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.card span{
+    font-size:18px;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    display:grid;
+    grid-template-columns:1.2fr 1fr 1fr 1fr;
+    gap:30px;
+    padding:25px 30px;
+    border-top:1px solid #1c5a8d;
+    margin-top:30px;
+}
+
+.footer-logo img{
+    width:150px;
+}
+
+.footer-coluna{
+    display:grid;
+    gap:8px;
+}
+
+.footer-coluna h3{
+    font-size:26px;
+    font-weight:normal;
+    margin-bottom:10px;
+}
+
+.footer-coluna a{
+    text-decoration:none;
+    color:#d9c28b;
+}
+
+.footer-coluna p{
+    line-height:1.4;
+}
+
+.redes{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.redes img{
+    width:28px !important;
+    height:28px !important;
+    object-fit:contain;
+    transition:.3s;
+}
+
+.redes img:hover{
+    transform:scale(1.1);
+}
+
+/* ================= RESPONSIVO ================= */
+
+@media(max-width:900px){
+
+header{
+    grid-template-columns:1fr;
+    gap:20px;
+}
+
+nav{
+    grid-auto-flow:row;
+    justify-content:center;
+}
+
+.barra-pesquisa{
+    width:100%;
+}
+
+.conteudo{
+    grid-template-columns:1fr;
+}
+
+.resultado{
+    grid-template-columns:1fr;
+}
+
+footer{
+    grid-template-columns:1fr;
+}
+
+}
+
+.card a{
+    display:block;
+}
+
+.card img{
+    transition:.3s;
+}
+
+.card img:hover{
+    transform:scale(1.03);
+}
+
+.busca{
+
+    font-size:22px;
+
+    text-decoration:none;
+
+    color:#d9c28b;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    transition:.3s;
+
+}
+
+.busca:hover{
+
+    transform:scale(1.2);
+
+    color:white;
+
+}
